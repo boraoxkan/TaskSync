@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "internal_id": "user-001",
+      "name": "Ali Veli",
+      "github_username": "aliveli-dev"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "GT-101",
+      "title": "Kullanıcı girişi için yetkilendirme altyapısı kurulsun",
+      "description": "JWT ve Bcrypt kullanarak bir login endpoint'i oluşturulacak.",
+      "assigned_to": "user-001",
+      "status": "To Do"
+    },
+    {
+      "task_id": "GT-102",
+      "title": "Profil sayfası arayüzü tasarlansın",
+      "description": "Kullanıcının adını ve e-postasını gösteren basit bir arayüz yapılacak.",
+      "assigned_to": "user-001",
+      "status": "To Do"
+    }
+  ]
+}
